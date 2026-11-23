@@ -553,12 +553,6 @@ export function GuestList() {
                   To help us plan a beautiful and intimate celebration, we kindly ask that you confirm your
                   attendance. Please search for your name below to confirm your presence at our special day.
                 </p>
-                <p className={`font-goudy-italic ${sectionType.textRelaxed}`} style={{ color: palette.body }}>
-                  If we do not receive your response by the deadline, we will assume you are unable to attend.
-                </p>
-                <p className={`${cinzel.className} ${sectionType.text} font-semibold tracking-wide`} style={{ color: palette.heading }}>
-                  RSVP Deadline: {siteConfig.details.rsvp.deadline}
-                </p>
                 {/* <p className={`${cinzel.className} ${sectionType.text} font-semibold tracking-wide`} style={{ color: palette.heading }}>
                   Coordinator: {siteConfig.details.rsvp.coordinator} · {siteConfig.details.rsvp.phone}
                 </p> */}
