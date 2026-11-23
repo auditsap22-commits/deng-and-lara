@@ -355,16 +355,6 @@ export function Hero({ visible = true }: HeroProps) {
           </div>
 
           <div className={`mt-7 sm:mt-8 flex flex-col items-center gap-5 ${vis(7)}`}>
-            <p
-              className={`${cinzel.className} font-semibold uppercase tracking-[0.14em] sm:tracking-[0.18em] leading-relaxed`}
-              style={{
-                color: "var(--color-welcome-text)",
-                fontSize: "clamp(0.72rem, 1.8vw, 0.85rem)",
-              }}
-            >
-              Venue details to follow
-            </p>
-
             <OrnamentalDivider compact />
 
             <p
