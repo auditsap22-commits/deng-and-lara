@@ -2,14 +2,9 @@
 
 import { useState, useEffect } from "react"
 import { motion } from "motion/react"
-import { Cinzel } from "next/font/google"
+import { cinzel } from "@/lib/fonts"
 import { Skeleton } from "@/components/ui/skeleton"
 import { sectionType } from "@/lib/section-typography"
-
-const cinzel = Cinzel({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-})
 
 const palette = {
   body: "var(--color-welcome-text)",

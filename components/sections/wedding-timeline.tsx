@@ -3,13 +3,8 @@
 import type { CSSProperties, ReactNode } from "react"
 import { layeredSectionTitleSize, sectionType } from "@/lib/section-typography"
 import { SectionCornerDecorations } from "@/components/section-corner-decorations"
-import { Cinzel } from "next/font/google"
+import { cinzel } from "@/lib/fonts"
 import localFont from "next/font/local"
-
-const cinzel = Cinzel({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-})
 
 const theSeasons = localFont({
   src: "../../Font/Fontspring-DEMO-theseasons-reg.otf",

@@ -5,12 +5,7 @@ import localFont from "next/font/local"
 import { useSiteConfig } from "@/hooks/use-site-config"
 import { SectionCornerDecorations } from "@/components/section-corner-decorations"
 import { layeredSectionTitleSize, sectionType } from "@/lib/section-typography"
-import { Cinzel } from "next/font/google"
-
-const cinzel = Cinzel({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-})
+import { cinzel } from "@/lib/fonts"
 
 const theSeasons = localFont({
   src: "../../Font/Fontspring-DEMO-theseasons-reg.otf",

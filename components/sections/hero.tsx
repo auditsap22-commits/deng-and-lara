@@ -2,14 +2,9 @@
 
 import { useEffect, useState } from "react"
 import localFont from "next/font/local"
-import { Cinzel } from "next/font/google"
+import { cinzel } from "@/lib/fonts"
 import { sectionType } from "@/lib/section-typography"
 import { SectionCornerDecorations } from "@/components/section-corner-decorations"
-
-const cinzel = Cinzel({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-})
 
 const theSeasons = localFont({
   src: "../../Font/Fontspring-DEMO-theseasons-reg.otf",

@@ -8,7 +8,7 @@ import {
   Phone,
   Sparkles,
 } from "lucide-react"
-import { Cinzel } from "next/font/google"
+import { cinzel } from "@/lib/fonts"
 import { Section } from "@/components/section"
 import { useSiteConfig } from "@/hooks/use-site-config"
 import {
@@ -16,11 +16,6 @@ import {
   coastalPalette,
   displayScript,
 } from "@/lib/coastal-palette"
-
-const cinzel = Cinzel({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-})
 
 const CORNER_DECO_CLASS =
   "block h-auto w-auto max-w-[100px] sm:max-w-[140px] md:max-w-[200px] lg:max-w-[240px] opacity-70"
