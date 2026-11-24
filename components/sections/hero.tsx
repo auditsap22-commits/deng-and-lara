@@ -351,16 +351,6 @@ export function Hero({ visible = true }: HeroProps) {
 
           <div className={`mt-7 sm:mt-8 flex flex-col items-center gap-5 ${vis(7)}`}>
             <OrnamentalDivider compact />
-
-            <p
-              className={`${cinzel.className} font-medium uppercase tracking-[0.12em] sm:tracking-[0.16em]`}
-              style={{
-                color: "rgba(28, 28, 30, 0.52)",
-                fontSize: "clamp(0.68rem, 1.65vw, 0.8rem)",
-              }}
-            >
-              RSVP by November 12, 2026
-            </p>
           </div>
 
           <div className={`mt-8 flex justify-center ${vis(8)}`}>
