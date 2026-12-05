@@ -21,6 +21,8 @@ export const siteConfig = {
     sponsors: "https://script.google.com/macros/s/AKfycbz_562RTc-tqqGG6kP6n_Xg53S4rAV41v_dMpKLH6Xn_nj7XzgpPxALcsa3mrRRcyHS-A/exec",  //done 
     proposalResponses: "https://script.google.com/macros/s/AKfycbwIUDKMoMIHVwbmr6KbgmBtlGRpMGj1Z9maeHSEwsFaXNi0dAH8WYhqbtiAfg_p5D4lgw/exec", // uses entourage script with action: proposal
     weddingDetails: "https://script.google.com/macros/s/AKfycbxlILpXCbq5UhynfyXWOKtOYnmLNu1DIBhJMXu8PDSvaW1LKst_JGZoT6jNZFGOfp0qig/exec",   //done
+    // Guest Photo Wall (google-apps-script/guest-photos.js). Secret goes in env GUEST_PHOTOS_SECRET.
+    guestPhotos: "",
 ////google share 
     googleShare: "https://docs.google.com/spreadsheets/d/1aNRnpQ8Aiaa_iTjZMhV98lFaJCiALaaSdCAywIX8rZA/edit?usp=sharing", 
   },

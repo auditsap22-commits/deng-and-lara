@@ -27,6 +27,7 @@ import { LoadingScreen } from "@/components/loader/LoadingScreen"
 import { Navbar } from "@/components/navbar"
 import { AppState } from "@/components/types"
 import { SnapShare } from "@/components/sections/snap-share"
+import { GuestPhotoWall } from "@/components/sections/guest-photo-wall"
 import { CoupleVideo } from "@/components/sections/couple-video"
 import { VideoMessage } from "@/components/sections/video-message"
 
@@ -113,6 +114,7 @@ export default function Home() {
               <Registry />
               <FAQ />
               <Messages />
+              <GuestPhotoWall />
               {/* <SnapShare /> */}
 
               <Footer />

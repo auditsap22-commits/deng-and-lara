@@ -29,6 +29,7 @@ const navLinks = [
   { href: "#registry", label: "Registry" },
   { href: "#faq", label: "FAQ" },
   { href: "#messages", label: "Messages" },
+  { href: "#guest-photos", label: "Photos" },
 ]
 
 export function Navbar() {
